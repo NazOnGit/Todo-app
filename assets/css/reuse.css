@@ -16,8 +16,7 @@ body {
   margin: 0;
   width: 100%;
   font-family: "Courier Prime", monospace;
-  /* color: #303030; */
-  color: red;
+  color: #303030;
   background-color: #d6d6d6;
   line-height: 1.6;
   text-transform: uppercase;
